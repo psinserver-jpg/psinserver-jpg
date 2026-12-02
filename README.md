@@ -29,8 +29,8 @@
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=psinserver-jpg&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=psinserver-jpg&layout=compact&theme=github_dark&hide_border=true&langs_count=6" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=psinserver-jpg&theme=github_dark" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=psinserver-jpg&theme=github_dark" />
 
 <img src="https://streak-stats.demolab.com?user=psinserver-jpg&theme=github-dark-blue&hide_border=true" />
 
@@ -50,7 +50,7 @@
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=psinserver-jpg&theme=github-compact&hide_border=true&area=true" width="100%" />
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=psinserver-jpg&theme=github_dark" width="100%" />
 
 <img src="https://komarev.com/ghpvc/?username=psinserver-jpg&label=VISITORS&color=2ea043&style=flat-square" />
 
