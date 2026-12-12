@@ -63,7 +63,7 @@
   <!-- rotating subtitle -->
   <g class="kr" font-size="17" text-anchor="middle" fill="#8b949e">
     <text x="440" y="112" class="l1">접속했습니다 — 새로운 세계에 오신 것을 환영합니다</text>
-    <text x="440" y="112" class="l2"><tspan fill="#e3b341">Game &amp; Web Developer</tspan> · Three.js · Rust · AI</text>
+    <text x="440" y="112" class="l2"><tspan fill="#e3b341">Web &amp; AI Developer</tspan> · Three.js · Rust · Python</text>
     <text x="440" y="112" class="l3">지금도 어딘가에서 <tspan fill="#56d364">세계를 만드는 중</tspan>...</text>
   </g>
 

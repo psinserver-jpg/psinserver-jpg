@@ -9,7 +9,7 @@
 ## 📜 About
 
 - 🧊 **Three.js** 로 브라우저 안에 3D 세계를 짓고 있어요
-- 🤖 **AI** — 이미지 LoRA 파인튜닝, 리듬게임 AI, AI 버튜버 실험 중
+- 🤖 **AI** — 이미지 LoRA 파인튜닝, osu-ai 플레이 모델, AI 버튜버 실험 중
 - 🦀 **Rust** 로 원격 CCTV 화면 월, 멀티 언어 DB 툴 같은 시스템 도구를 만들어요
 - 🏢 Guild: [**OSS-Ncode**](https://github.com/OSS-Ncode)
 
@@ -24,7 +24,6 @@
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white" />
   <img src="https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white" />
-  <img src="https://img.shields.io/badge/Roblox_Studio-00A2FF?style=for-the-badge&logo=robloxstudio&logoColor=white" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
 </p>
 
