@@ -8,7 +8,6 @@
 
 ## 📜 About
 
-- 🎮 웹에서 돌아가는 **게임**을 만드는 걸 좋아해요 — 리듬게임, 생존게임, 공포게임, 3D MMORPG 데모까지
 - 🧊 **Three.js** 로 브라우저 안에 3D 세계를 짓고 있어요
 - 🤖 **AI** — 이미지 LoRA 파인튜닝, 리듬게임 AI, AI 버튜버 실험 중
 - 🦀 **Rust** 로 원격 CCTV 화면 월, 멀티 언어 DB 툴 같은 시스템 도구를 만들어요
@@ -30,16 +29,6 @@
 </p>
 
 ## 🗡️ Quest Log
-
-#### 🎮 Game Dungeon
-
-| 퀘스트 | 설명 | 장비 |
-|:--|:--|:--|
-| [🏰 erheim](https://github.com/psinserver-jpg/erheim) | 에르하임: 사자의 맹세 — 쿼터뷰 3D MMORPG 웹 데모 | JavaScript · 3D |
-| [👻 janhyang](https://github.com/psinserver-jpg/janhyang) | 1인칭 공포 게임 「잔향」 웹 빌드 | HTML |
-| [🎵 dj_game2](https://github.com/psinserver-jpg/dj_game2) | 리듬게임 | TypeScript |
-| [🏕️ dj_game3](https://github.com/psinserver-jpg/dj_game3) | 생존게임 | JavaScript |
-| [💎 dj_game1](https://github.com/psinserver-jpg/dj_game1) | 보석게임 | TypeScript |
 
 #### 🤖 AI Laboratory
 
