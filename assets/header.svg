@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="150" viewBox="0 0 880 150">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#0d1117"/>
+    </linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
+      <path d="M20 0H0V20" fill="none" stroke="#56d364" stroke-opacity=".06"/>
+    </pattern>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <rect width="4" height="2" fill="#000" fill-opacity=".18"/>
+    </pattern>
+    <clipPath id="reveal">
+      <rect x="250" y="0" width="400" height="150" class="type"/>
+    </clipPath>
+    <style>
+      .mono{font-family:Consolas,'SFMono-Regular','Courier New',monospace}
+      .kr{font-family:'Malgun Gothic','Apple SD Gothic Neo','Noto Sans KR',sans-serif}
+      .type{animation:type 1.6s steps(15) .3s both}
+      @keyframes type{from{width:0}to{width:400px}}
+      .cur{animation:blink 1s steps(1) infinite}
+      @keyframes blink{50%{opacity:0}}
+      .tw{animation:tw 3s ease-in-out infinite}
+      .tw2{animation:tw 4s ease-in-out 1.2s infinite}
+      .tw3{animation:tw 2.6s ease-in-out .6s infinite}
+      @keyframes tw{0%,100%{opacity:.15}50%{opacity:1}}
+      .l1,.l2,.l3{opacity:0;animation:cycle 9s infinite}
+      .l2{animation-delay:3s}.l3{animation-delay:6s}
+      @keyframes cycle{0%{opacity:0;transform:translateY(6px)}5%,30%{opacity:1;transform:translateY(0)}36%,100%{opacity:0;transform:translateY(-6px)}}
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="878" height="148" rx="14" fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+  <rect x="1" y="1" width="878" height="148" rx="14" fill="url(#grid)"/>
+
+  <!-- stars -->
+  <g fill="#e3b341">
+    <rect x="70" y="30" width="3" height="3" class="tw"/>
+    <rect x="812" y="38" width="3" height="3" class="tw2"/>
+    <rect x="760" y="112" width="2" height="2" class="tw3"/>
+    <rect x="120" y="116" width="2" height="2" class="tw2"/>
+    <rect x="690" y="24" width="2" height="2" class="tw"/>
+  </g>
+  <g fill="#79c0ff">
+    <rect x="200" y="22" width="2" height="2" class="tw3"/>
+    <rect x="610" y="124" width="3" height="3" class="tw"/>
+    <rect x="40" y="84" width="2" height="2" class="tw2"/>
+    <rect x="842" y="90" width="2" height="2" class="tw3"/>
+  </g>
+
+  <!-- corner brackets -->
+  <g stroke="#56d364" stroke-width="2" fill="none" stroke-opacity=".7">
+    <path d="M18 34V18H34"/><path d="M846 18H862V34"/>
+    <path d="M18 116V132H34"/><path d="M846 132H862V116"/>
+  </g>
+
+  <!-- title -->
+  <g clip-path="url(#reveal)">
+    <text x="440" y="76" text-anchor="middle" class="mono" font-size="40" font-weight="700" fill="#56d364" letter-spacing="2">&#9654; PLAYER "PSIN"</text>
+  </g>
+  <rect x="636" y="48" width="14" height="32" fill="#56d364" class="cur"/>
+
+  <!-- rotating subtitle -->
+  <g class="kr" font-size="17" text-anchor="middle" fill="#8b949e">
+    <text x="440" y="112" class="l1">접속했습니다 — 새로운 세계에 오신 것을 환영합니다</text>
+    <text x="440" y="112" class="l2"><tspan fill="#e3b341">Game &amp; Web Developer</tspan> · Three.js · Rust · AI</text>
+    <text x="440" y="112" class="l3">지금도 어딘가에서 <tspan fill="#56d364">세계를 만드는 중</tspan>...</text>
+  </g>
+
+  <rect x="1" y="1" width="878" height="148" rx="14" fill="url(#scan)"/>
+</svg>
